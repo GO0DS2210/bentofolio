@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: bentofolio
+    runtime: static
+    staticPublishPath: .
+    routes:
+      - type: redirect
+        source: /editorial
+        destination: /editorial/

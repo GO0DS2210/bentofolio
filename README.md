@@ -63,14 +63,23 @@ bentofolio/
 
 ---
 
-## Free Hosting (GitHub Pages)
+## Free Hosting (GitHub Pages, Vercel, Render, or Netlify)
 
+### GitHub Pages (Already Active)
 1. Go to **Settings → Pages** in your GitHub repository.
 2. Under **Build and deployment → Source**, choose **Deploy from a branch**.
 3. Select branch **`main`** and folder **`/ (root)`**, then click **Save**.
 4. Both `/` and `/editorial/` will be live in ~1 minute.
 
-*(Alternatively, drag & drop the root folder onto [Netlify Drop](https://app.netlify.com/drop) for an instant deployment.)*
+### Vercel (Zero-Config Static)
+1. Open [vercel.com/new](https://vercel.com/new) and import `GO0DS2210/bentofolio`.
+2. Leave Framework Preset as **Other** (no build command needed; [`vercel.json`](vercel.json) preserves `/editorial/` relative paths and sets caching/security headers).
+3. Click **Deploy**.
+
+### Render (Free Static Site)
+1. Open [dashboard.render.com](https://dashboard.render.com) → **New +** → **Blueprint** → select `GO0DS2210/bentofolio` (configured via [`render.yaml`](render.yaml)).
+
+*(Alternatively, drag & drop the root folder onto [Netlify Drop](https://app.netlify.com/drop) or connect via [`netlify.toml`](netlify.toml).)*
 
 ---
 
